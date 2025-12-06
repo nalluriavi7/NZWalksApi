@@ -1,0 +1,11 @@
+E:\learning\Udemy\NZWalks\NZWalks\NZWalks.API\obj\Release\net8.0\PubTmp\Out\NZWalks.API.exe
+E:\learning\Udemy\NZWalks\NZWalks\NZWalks.API\obj\Release\net8.0\PubTmp\Out\appsettings.Development.json
+E:\learning\Udemy\NZWalks\NZWalks\NZWalks.API\obj\Release\net8.0\PubTmp\Out\appsettings.json
+E:\learning\Udemy\NZWalks\NZWalks\NZWalks.API\obj\Release\net8.0\PubTmp\Out\NZWalks.API.dll
+E:\learning\Udemy\NZWalks\NZWalks\NZWalks.API\obj\Release\net8.0\PubTmp\Out\NZWalks.API.deps.json
+E:\learning\Udemy\NZWalks\NZWalks\NZWalks.API\obj\Release\net8.0\PubTmp\Out\NZWalks.API.runtimeconfig.json
+E:\learning\Udemy\NZWalks\NZWalks\NZWalks.API\obj\Release\net8.0\PubTmp\Out\NZWalks.API.pdb
+E:\learning\Udemy\NZWalks\NZWalks\NZWalks.API\obj\Release\net8.0\PubTmp\Out\Microsoft.OpenApi.dll
+E:\learning\Udemy\NZWalks\NZWalks\NZWalks.API\obj\Release\net8.0\PubTmp\Out\Swashbuckle.AspNetCore.Swagger.dll
+E:\learning\Udemy\NZWalks\NZWalks\NZWalks.API\obj\Release\net8.0\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\learning\Udemy\NZWalks\NZWalks\NZWalks.API\obj\Release\net8.0\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerUI.dll

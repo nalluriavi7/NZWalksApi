@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35828.75
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NZWalks.API", "NZWalks.API\NZWalks.API.csproj", "{5BA1156E-BBC8-41C9-951F-F4F473A02EAB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5BA1156E-BBC8-41C9-951F-F4F473A02EAB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5BA1156E-BBC8-41C9-951F-F4F473A02EAB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5BA1156E-BBC8-41C9-951F-F4F473A02EAB}.Release|Any CPU.ActiveCfg = Debug|Any CPU
+		{5BA1156E-BBC8-41C9-951F-F4F473A02EAB}.Release|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {44C0719C-ECC0-4F62-AE1A-E67D48ED87F0}
+	EndGlobalSection
+EndGlobal
